@@ -1,4 +1,4 @@
-## Introduction to Object Oriented Programming 2017
+## Introduction to Object Oriented Programming 2018
 ### Bar Ilan University
 
 **Instructor**: Dr. Yoav Goldberg
@@ -13,7 +13,7 @@ Mor Sinay<br>
 This course intends to teach the basic of object-oriented programming, through programming in the Java programming language.
 
 ### Course Material
-Available [here](https://piazza.com/biu.ac.il/spring2017/oop/resources)
+Available [here](https://piazza.com/biu.ac.il/spring2018/oop/resources)
 
 ### Optional Reading
 

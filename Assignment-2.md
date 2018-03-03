@@ -1,4 +1,4 @@
-<!-- Due Data: 27/3/2016, 23:59.
+<!--
 
 ## Objects, Geometry, Abstract Art and Bouncing Balls
 
@@ -91,7 +91,8 @@ You do not need to specify a `run` target in the makefile for this task.
 
 ## Part 2: GUI and Abstract Art
 
-In this part, we provide you with some code (the `GUI` class) that handles drawing graphics to a window.
+In this part, we provide you with some code (the `GUI` class) that handles drawing graphics to a window 
+(The name [GUI](https://en.wikipedia.org/wiki/Graphical_user_interface) stands for Graphical User Interface).
 You do not need to understand how the GUI class works, but you do need to understand how to use it.
 
 Here is a simple program that uses the GUI class:
@@ -189,7 +190,7 @@ In this part, you will draw balls (which are circles) and move them across the s
 ### What to submit?
 For this part, you need to include all the classes defined below.
 
-The target 'make run3.2' will run the 'BouncingBallAnimation' class, and 'make run3.3' will run the 'MultipleBouncingBallsAnimation' class.
+The target `make run3.2` will run the `BouncingBallAnimation` class, and `make run3.3` will run the `MultipleBouncingBallsAnimation` class.
 
 ### Task 3.1: Static Balls which you can draw.
 
@@ -294,7 +295,7 @@ public void moveOneStep() {
 Now change the animation loop from above to:
 ```java
       GUI gui = new GUI("title",200,200);
-      Sleeper sleeper = new Slepper();
+      Sleeper sleeper = new Sleeper();
       Ball ball = new Ball(0, 0, 30, java.awt.Color.BLACK);
       ball.setVelocity(2, 2);
       while (true) {
@@ -383,3 +384,4 @@ Your final submission should include (at least) the following classes, with at l
 Your makefile should include the targets `compile` to compile everything, as well as `run2`, `run3.2`, `run3.3`, `run3.4` as described above.
 
 You do not need to include the file biuoop.jar, and can assume it is available in the same directory as the makefile.
+-->

@@ -1,4 +1,4 @@
-<!-- Due date: 29/5, 2016. 23:59.
+i<!--
 
 # Block Removal, Lives, Scores and Multiple Levels
 
@@ -426,7 +426,7 @@ public class Game implements Animation {
    private AnimationRunner runner;
    private boolean running;
    // ...
-   public boolean shouldStop() { !this.running; }
+   public boolean shouldStop() { return !this.running; }
    public void doOneFrame(DrawSurface d) {
       // the logic from the previous playOneTurn method goes here.
       // the `return` or `break` statements should be replaced with
@@ -738,3 +738,4 @@ make compile
 make jar
 java -jar ass5game.jar
 ```
+-->

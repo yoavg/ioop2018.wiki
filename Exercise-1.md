@@ -14,8 +14,8 @@ The estimation method relies on random numbers -- every time you run it, you the
 
 Your task is to write a program to find out.
 
-Let's define the `spread` for a method if K random points to be the difference between the maximum and the minimum estimated values of PI.
-Write a class, `MonteCarloSpreadEstimator`, whose job is to calculate the spread of the method when using 10, 100, 1000, 10000, 100000 and 1000000 random points.
+Let's define the `spread` for a method using K random points to be the difference between the maximum and the minimum estimated values of PI, when we run the estimation for N times. 
+Write a class, `MonteCarloSpreadEstimator`, whose job is to calculate the spread of the method when using 10, 100, 1000, 10000, 100000 and 1000000 random points, when running 20 estimations.
 The output should be 6 lines, where each line lists the number of points and the spread achieved using this number of points.
 
 You should use the existing classes to do so. Notice how easy it is to use a class in a different context when the algorithm is inside an object method and not inside main!

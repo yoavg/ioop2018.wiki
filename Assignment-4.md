@@ -1,4 +1,4 @@
-<!-- Due date: 8 May, 2016.
+<!--
 
 ## Mathematical Expressions, Automatic Differentiation and Algebraic Simplification
 
@@ -326,7 +326,7 @@ goal.
 
 Your code should include at least the following classes, interfaces and abstract classes:
 `Num`, `Var`, `Sin`, `Cos`, `Neg`, `Plus`, `Minus`, `Mult`, `Div`, `Pow`, `Log`.
-`Expression`, `BinaryExpression`, `UnaryExpression`.
+`Expression`, `BaseExpression`, `BinaryExpression`, `UnaryExpression`.
 
 You should also include a class called `ExpressionsTest` including a `main` method that
 will:
@@ -353,7 +353,8 @@ Your makefile should have a `run` target to run the ExpressiosTest main class.
 ### If you did the bonus:
 
 Same as above, but also submit:
-* A text file (NOT .doc, plain ascii English text) called README.txt describing the kinds of simplifications you did and the approach you took to do them.
-* A file called SimplificationDemo.java with a main that demonstrates your simplification (and prints out pairs of non-simplified and simplified expressions).
+* A text file (NOT .doc, plain ascii English text) called `README.txt` describing the kinds of simplifications you did and the approach you took to do them.
+* A file called `SimplificationDemo.java` with a main that demonstrates your simplification (and prints out pairs of non-simplified and simplified expressions).
 * Your makefile should include a target called "bonus" that will run your SimplificationDemo class.
- 
+* Note that a large part of your nouns grade will be determined based on the quality of the explanations in the `README.txt` file, and on the examples in the `SimplificationDemo.java` program and its output. You need to convince that you did something cool. (Of course, you also have to actually DO something cool. But if you implement the best simplification ever but don't describe and demonstrate it properly, it will not be sufficient).
+-->

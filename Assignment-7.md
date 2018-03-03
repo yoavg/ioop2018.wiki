@@ -1,4 +1,4 @@
-<!-- **Deadline: June 23, 2016**
+<!--
 
 # Code Reuse - Space Invaders
 
@@ -25,6 +25,7 @@ java -jar space-invaders.jar
 
 **Specifically**:
 
+* Screen size is 800 x 600
 * There is a player controlled space-ship that moves left and right at the bottom of the screen.
 * Above the space-ship, there are "shields" that are slowly destroyed when they are shot.
 * Above the shields, there are aliens.
@@ -51,7 +52,7 @@ java -jar space-invaders.jar
    * Highscore tracking should also work just like the last Arkanoid version we implemented.
 
 
-## Hints
+## Notes
 
 * You can re-use many of the classes you wrote for the Arkanoid game, without changing their code.
 
@@ -65,9 +66,18 @@ java -jar space-invaders.jar
   * There is a 10 pixel gap between the rows and the columns.
   * You can use [this image](ass7/enemy.png) for the aliens or create one yourself.
   
+## Code Description
+You will need to submit a `pdf` file called README.pdf describing your solution.
+In particular, it should include:
+
+- The list of interfaces and classes in your code, and for each one a description of its purpose and responsibilities.
+- A brief description of how you implemented the following: (a) the Aliens formation; (b) the shields; (c) shots by aliens; (d) shots by player.
+ 
 ## What to submit:
 
 You need to submit a file called `ass7.zip` containing everything needed to compile and run your game (source code, resources).
+
+The file should also contain the `README.pdf` file, in the main folder.
 
 Your `compile` target should compile all the classes.
 
@@ -88,3 +98,4 @@ java -jar space-invaders.jar
 ```
 
 Like in the previous assignment, it is OK to have the `hashCode` checkstyle error.
+-->

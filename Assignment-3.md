@@ -1,4 +1,4 @@
-<!-- Due Date: 23:59, April 10, 2016.
+<!--
 
 # Collision Detection, Paddle and Blocks
 
@@ -14,6 +14,48 @@ its direction. In this assignment, the blocks will remain on the screen after be
 we will deal with block removal in future assignments.
 
 A new Object-oriented construct we will use are Interfaces.
+
+## Interfaces
+
+Some of you may start this assignment **before** learning about interfaces in the lectures and in the tirgul sessions.
+This is OK. You will start using them here, get used to the syntax, and be less surprised when we encounter them in class later. We will cover interfaces in the week of the assignment, and discuss the "why" part of using interface.
+
+Very briefly, an interface is a contract between a class and a user. 
+
+When we say: "The interface Y has methods A,B,C" it means that the name Y defines a list of methods and their signatures (parameter types and return types).
+
+When we say: "class X implements interface Y" it means that the class must have the methods defined by interface Y (in our case, the methods A,B,C). The class must also declare that it is implementing the interface.
+
+For example:
+```java
+public interface Y {
+   void A();
+   int B(int i1, int i2);
+   void C(int i3);
+}
+
+public class X implements Y {
+    // members
+    // constructor
+    public X() {
+        // ....
+    }
+    // methods 
+    // ...
+    void A() {
+        // ...
+    }
+    int B(int i1, int i2) {
+        // ...
+    }
+    void C(int i3) {
+        // ...
+    }
+    // it is OK to have additional methods not specified in the interface.
+}
+```
+
+So, when we say "class X should implement interface Y", you can think of it as saying: "here is list of methods that class X must have". 
 
 ## biuoop
 
@@ -397,3 +439,5 @@ Your `compile` target should compile all the classes.
 Your single `run` target should run the main in the `Ass3Game` class.
 
 Like in the previous assignment, it is OK to have the `hashCode` checkstyle error.
+
+-->

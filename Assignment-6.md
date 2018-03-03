@@ -1,4 +1,4 @@
-<!-- Due data: Tuesday, June 14, 2016 (midnight).
+<!--
 
 # Java I/O: Reading and Writing Files
 ## High-scores, level-specification files.
@@ -551,7 +551,7 @@ Behind the scenes, level-sets are implemented as different level specification f
 ```
 a:level 1 name
 path-to-level-1-file
-b:level 3 name
+b:level 2 name
 path-to-level-2-file
 c:level 3 name
 path-to-level-3-file
@@ -633,3 +633,4 @@ java -jar ass6game.jar
 ```
 
 Like in the previous assignment, it is OK to have the `hashCode` checkstyle error.
+-->

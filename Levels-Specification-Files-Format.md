@@ -43,7 +43,7 @@ Each block definition has the following properties:
     * `color(colorname)`, see definition above (same as with fill).
     * `color(RGB(x,y,z))`, see definition above (same as with fill).
 
-A block is defined on a `bdef` line. Each `bdef` line specifies one block type, and lists its properties. Some properties may be missing. In this case, their values are taken from the `default` line. If a required property is defined and there is no default for it the parsing process should fail.
+A block is defined on a `bdef` line. Each `bdef` line specifies one block type, and lists its properties. Some properties may be missing. In this case, their values are taken from the `default` line. If a required property is not defined and there is no default for it the parsing process should fail.
 
 A spacer-definition line has two properties (it does not inherit default definitions):
 * `symbol`: the character which is used to represent the space-type in the levels-information file. Must be a single character.

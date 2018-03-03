@@ -24,13 +24,12 @@ make run
 
 **TIP** you may want to add a `check` target to your makefile, that will run [checkstyle](CodingStyle) on all your code, and verify that `make check` runs smoothly, before you submit.
 
-**Pair submission**
+**User IDs**
 
-* The first line of the makefile should be `# id1 id2` where `id1` and `id2` are the ID-numbers of the submitting pair.
-* The second line of the makefile should be `# user1 user2` where `user1` and `user2` are the biu user names 
-of the submitting pair.
-* In the rare case you are submitting lone, use only one `id` and one `user`.
-* Make sure to have at least one space between the `#` and the `id` or `user`.
+* The first line of the makefile should be `# id` where `id` is the ID-number (תעודת זהות) of the submitting student.
+* The second line of the makefile should be `# user ` where `user` is the biu user name 
+of the submitting student.
+* Make sure to have at least one space between the `#` and the `id` or `user`
 
 
 
@@ -45,12 +44,12 @@ Note that `make` is not the preferred way to build java projects. We chose to us
 Those of you who prefer to use `ant` instead of `make` are encouraged to do so. Just supply the appropriate build file. Even if you do use `ant` you should also supply a makefile.
 The makefile will include:
 
-a) The `# id1 id2` and `# user1 user2` lines as described above.
+a) The `# id` and `# user` lines as described above.
 
 b) The `compile` and `run` targets as above, where each target will call the corresponding ant target, for example:
 ```makefile
-# 123898098 779878979
-# user1 user2
+# 123898098 
+# user
 compile:
    ant compile
 
@@ -58,4 +57,3 @@ run1:
    ant run1
 
 ```
-

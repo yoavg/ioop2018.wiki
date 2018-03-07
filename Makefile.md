@@ -30,5 +30,5 @@ We can also say `make target2 target1` and it will invoke both of them.
 
 Note that the last target in the example (`target3`) has also words after the `:`. These are called _dependencies_. When you invoke a target, it will first invoke all of its dependencies, and then its commands. So if we run `make target3` it will run `command_3` followed by `command_4`.
 
-In our case, we use make to build and run java programs, so the commands will be commands to compile jave programs (lines starting with `javac`) or to run jave programs (lines starting with `java`).
+In our case, we use make to build and run java programs, so the commands will be commands to compile jave programs (lines starting with `javac`) or to run java programs (lines starting with `java`).
 

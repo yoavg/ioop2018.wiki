@@ -6,7 +6,6 @@
 **TAs**:<br> 
 Roee Aharoni<br>
 Eyal Dayan<br>
-Mor Sinay<br>
 
 ### About
 

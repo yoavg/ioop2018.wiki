@@ -81,6 +81,8 @@ public class Line {
 The `intersectionWith(Line other)` method is a bit complicated.
 You can find some hints about how to calculate the intersection between two line segments [here](http://www.mathopenref.com/coordintersection.html).
 
+Note that you are working with segments, and not abstract lines (every two non-parallel lines intersect, but not every two segments). You can treat segments that have infinitely many intersection points (segments from the same line) as having zero intersection points.
+
 ### Testing your code
 You can perform some sanity-checks for your code using our provided [GeometryTester](code/ass2/GeometryTester.java) class.
 

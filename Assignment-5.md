@@ -1,4 +1,4 @@
-i<!--
+<!--
 
 # Block Removal, Lives, Scores and Multiple Levels
 

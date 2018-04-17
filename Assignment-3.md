@@ -314,7 +314,7 @@ a sprite and a collidable.  So when we add a Ball we need to call only
 What if we forget one of them? Or if we try to add ball as a collidable?
 This is error-prone. What can we do? One way around this
 is to let each of the game objects know how they should be added to the game.
-In this example, both Ball and Sprite will have a `addToGame(Game g)` method.
+In this example, both Ball and Block will have a `addToGame(Game g)` method.
 This method will be in charge of adding the ball and the block to the game,
 calling the appropriate game methods.
 

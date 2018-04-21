@@ -1,4 +1,3 @@
-<!--
 
 ## Mathematical Expressions, Automatic Differentiation and Algebraic Simplification
 
@@ -215,7 +214,9 @@ What do we do with constants like `e` or `Pi` that can take part in definition o
 and that can also arise when computing derivatives? One option is to just treat them as variables,
 so `e` will be `new Var("e")`. This is consistent with the mathematics, and is a good modeling of the problem. And when someone wants to compute the value of the expression, they can either assign a value to the variable (setting `e` to 2.71828 or a similar value) or leave it as a variable. It is up to the user to assign the correct value when evaluating the expression. Taking this approach in this assignment is perfectly fine.
 
-An alternative approach is to introduce a new type, called `Const` that will be initialized upon construction with both its name and its value (`new Const("e", 2.71828)`). You can also use this approach if it is more convenient or feels more natural to you.
+An alternative approach is to introduce a new type, called `Const` that will be initialized upon construction with both its name and its value (`new Const("e", 2.71828)`). 
+
+In this assignment, we will use the first option (`e` and `Pi` being variables). Whenever your code needs to create an `e` or `Pi` (for example when differentiating some funcion), create a variable called `e` or `Pi` (with the exact same case as we have here).
 
 ## Part 3 -- Simplification
 
@@ -357,4 +358,3 @@ Same as above, but also submit:
 * A file called `SimplificationDemo.java` with a main that demonstrates your simplification (and prints out pairs of non-simplified and simplified expressions).
 * Your makefile should include a target called "bonus" that will run your SimplificationDemo class.
 * Note that a large part of your nouns grade will be determined based on the quality of the explanations in the `README.txt` file, and on the examples in the `SimplificationDemo.java` program and its output. You need to convince that you did something cool. (Of course, you also have to actually DO something cool. But if you implement the best simplification ever but don't describe and demonstrate it properly, it will not be sufficient).
--->

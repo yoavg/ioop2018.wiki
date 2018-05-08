@@ -1,5 +1,3 @@
-<!--
-
 # Block Removal, Lives, Scores and Multiple Levels
 
 ## Introduction
@@ -738,4 +736,3 @@ make compile
 make jar
 java -jar ass5game.jar
 ```
--->
